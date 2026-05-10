@@ -1,0 +1,26 @@
+name = "ecommerce"
+compatibility_date = "2024-11-18"
+compatibility_flags = ["nodejs_compat_v2"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "store-db"
+database_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+migrations_dir = "drizzle/migrations"
+
+[[r2_buckets]]
+binding = "R2_PUBLIC"
+bucket_name = "store-public"
+
+[[r2_buckets]]
+binding = "R2_PRIVATE"
+bucket_name = "store-private"
+
+[vars]
+WHATSAPP_NUMBER = "1234567890"
+SUPPORT_EMAIL = "support@demo.com"
+ADMIN_USERNAME = "admin"
+
+# sha256 hash of the admin password = admin123
+ADMIN_PASSWORD_HASH = "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+SESSION_SECRET = "super_secret_session_key"
